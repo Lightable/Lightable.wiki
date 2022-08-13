@@ -24,6 +24,8 @@
 * `/FileController.kt` Contains File logic & storage **TBM**
 * `/RebaseMongoDatabase.kt` Contains the rebase of the original Mongo database controller. __
 
+Feel free to un-f*ck the project structure whenever you want...
+
 #### For the clients:
 
 1. Have NodeJS installed (It may work with Deno)
