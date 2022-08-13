@@ -1,4 +1,4 @@
-## Self-hosting
+## Self-hosting (SERVER ONLY)
 
 ### Getting started
 
