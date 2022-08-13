@@ -25,7 +25,8 @@ ScyllaDB by default takes the entire system memory. This is not good for hosting
 
 MongoDB memory is proportional to the data on the DB
 
-TensorFlow will spike around 2-5gb of memory when doing detection (it will also eat all the CPU, this is no exaggeration). It will spin back down and free up resources once its finished. 
+TensorFlow will spike around 2-5gb of memory when doing detection (it will also eat all the CPU, this is no [exaggeration](https://raw.githubusercontent.com/brys0/Lightable/pre-alpha/assets/WindowsTerminal_fkoirxkfqO.png)). It will spin back down and free up resources once its finished. 
+
 
  
 
